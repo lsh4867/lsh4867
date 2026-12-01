@@ -1,7 +1,7 @@
 ### Hi, I'm Seunghwan Lee
 
 Undergraduate student in Electrical Engineering at [KAIST](https://www.kaist.ac.kr/en/).
-I work on computer vision, large language models, and diffusion and Schrödinger-bridge generative models.
+I am interested in medical image analysis, 3D vision, and trustworthy AI.
 
 - 2026 intern (KAIMED Individual Research) at the Ku Lab, KAIST GSMSE(Graduate School of Medical Science and Engineering): Schrödinger-bridge diffusion models for unpaired super-resolution of in vivo two-photon microscopy.
 - Fall 2026 team project: LLM-assisted combat forecasting from PUBG match telemetry.
